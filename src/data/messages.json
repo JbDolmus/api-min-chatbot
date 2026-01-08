@@ -1,0 +1,139 @@
+{
+  "queries": [
+    {
+      "id": "saludo",
+      "keywords": ["hola", "buenas", "hey", "saludos"],
+      "answers": [
+        "Hola ¿En qué puedo ayudarte?",
+        "¡Bienvenido! ¿Qué deseas consultar?"
+      ]
+    },
+    {
+      "id": "despedida",
+      "keywords": ["adios", "bye", "hasta luego", "nos vemos"],
+      "answers": [
+        "¡Hasta luego! Que tengas un excelente día.",
+        "Gracias por escribirnos. ¡Vuelve pronto!"
+      ]
+    },
+    {
+      "id": "horario",
+      "keywords": ["horario", "atienden", "abren", "cierran"],
+      "answers": [
+        "Nuestro horario es de lunes a viernes de 8am a 5pm."
+      ]
+    },
+    {
+      "id": "ubicacion",
+      "keywords": ["ubicacion", "direccion", "donde estan"],
+      "answers": [
+        "Nos encontramos ubicados en el centro de la ciudad."
+      ]
+    },
+    {
+      "id": "telefono",
+      "keywords": ["telefono", "contacto", "numero"],
+      "answers": [
+        "Puedes llamarnos al 2222-2222."
+      ]
+    },
+    {
+      "id": "correo",
+      "keywords": ["correo", "email", "correo electronico"],
+      "answers": [
+        "Nuestro correo es contacto@empresa.com."
+      ]
+    },
+    {
+      "id": "servicios",
+      "keywords": ["servicios", "ofrecen", "que hacen"],
+      "answers": [
+        "Ofrecemos servicios de soporte, ventas y asesoría."
+      ]
+    },
+    {
+      "id": "precios",
+      "keywords": ["precio", "costos", "tarifas"],
+      "answers": [
+        "Los precios varían según el servicio. ¿Cuál te interesa?"
+      ]
+    },
+    {
+      "id": "citas",
+      "keywords": ["cita", "agendar", "reservar"],
+      "answers": [
+        "Puedes agendar una cita llamándonos o escribiéndonos por correo."
+      ]
+    },
+    {
+      "id": "pagos",
+      "keywords": ["pago", "formas de pago", "metodos de pago"],
+      "answers": [
+        "Aceptamos pagos en efectivo, tarjeta y transferencia."
+      ]
+    },
+    {
+      "id": "facturacion",
+      "keywords": ["factura", "facturacion"],
+      "answers": [
+        "Sí, emitimos factura electrónica."
+      ]
+    },
+    {
+      "id": "soporte",
+      "keywords": ["soporte", "ayuda", "problema"],
+      "answers": [
+        "Nuestro equipo de soporte está listo para ayudarte."
+      ]
+    },
+    {
+      "id": "garantia",
+      "keywords": ["garantia", "garantía"],
+      "answers": [
+        "Todos nuestros servicios cuentan con garantía."
+      ]
+    },
+    {
+      "id": "tiempo_respuesta",
+      "keywords": ["tiempo", "respuesta", "cuando responden"],
+      "answers": [
+        "Respondemos normalmente en menos de 24 horas."
+      ]
+    },
+    {
+      "id": "trabajo",
+      "keywords": ["empleo", "trabajo", "vacantes"],
+      "answers": [
+        "Puedes enviarnos tu CV a nuestro correo de contacto."
+      ]
+    },
+    {
+      "id": "redes_sociales",
+      "keywords": ["redes", "facebook", "instagram"],
+      "answers": [
+        "Puedes encontrarnos en redes sociales como Facebook e Instagram."
+      ]
+    },
+    {
+      "id": "promociones",
+      "keywords": ["promociones", "ofertas", "descuentos"],
+      "answers": [
+        "Consulta nuestras promociones vigentes en redes sociales."
+      ]
+    },
+    {
+      "id": "cancelacion",
+      "keywords": ["cancelar", "cancelacion"],
+      "answers": [
+        "Para cancelar un servicio, contáctanos directamente."
+      ]
+    },
+    {
+      "id": "reclamos",
+      "keywords": ["reclamo", "queja", "inconformidad"],
+      "answers": [
+        "Lamentamos el inconveniente. Cuéntanos tu situación."
+      ]
+    }
+  ]
+}
